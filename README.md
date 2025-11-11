@@ -2,6 +2,7 @@
 
 Instagram iOS with SSL pinning bypassed / Instagram with certificate pinning bypassed.
 Get your private api endpoints now! 
+
 - DO NOT NEED JAILBREAK 
 - DO NOT NEED FRIDA
   
