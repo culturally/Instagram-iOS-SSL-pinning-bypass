@@ -2,6 +2,7 @@
 
 Instagram iOS with SSL pinning bypassed / Instagram with certificate pinning bypassed.
 Get your private api endpoints now!!
+Repo Regularly Updated !
 
 - DO NOT NEED JAILBREAK 
 - DO NOT NEED FRIDA
@@ -17,7 +18,7 @@ You can read more about SSL Pinning here: https://yinsolutions.org/blogs/how-to-
 
 ## Info
 
-- Current version which was bypassed: 395.0.0 (unreleased, costs money)
+- Current version which was bypassed: 395.0.0 (unreleased)
 - You can now intercept all requests
 - iOS Only
 - Tested on iOS 15.4.1
@@ -36,6 +37,7 @@ You can read more about SSL Pinning here: https://yinsolutions.org/blogs/how-to-
 
 | Icon | Bundle ID | Version | File Type | Download |
 | ------------------ |:------:|:------:|:------:|:------:|
+| <img src="http://pngimg.com/uploads/instagram/instagram_PNG10.png" width="20">| [com.burbn.instagram](https://github.com/culturally/Instagram-iOS-SSL-pinning-bypass/releases/download/390.0/Instagram390.ipa) | 390.0.0 | IPA | [Click here](https://github.com/culturally/Instagram-iOS-SSL-pinning-bypass/releases/download/390.0/Instagram390.ipa) |
 | <img src="http://pngimg.com/uploads/instagram/instagram_PNG10.png" width="20">| [com.burbn.instagram](https://github.com/culturally/Instagram-iOS-SSL-pinning-bypass/releases/download/381.0/Instagram381.0.ipa) | 381.0.0 | IPA | [Click here](https://github.com/culturally/Instagram-iOS-SSL-pinning-bypass/releases/download/381.0/Instagram381.0.ipa) |
 | <img src="http://pngimg.com/uploads/instagram/instagram_PNG10.png" width="20">| [com.burbn.instagram](https://github.com/culturally/Instagram-iOS-SSL-pinning-bypass/releases/download/367.0/Instagram367.0.ipa) | 367.0.0 | IPA | [Click here](https://github.com/culturally/Instagram-iOS-SSL-pinning-bypass/releases/download/367.0/Instagram367.0.ipa) |
 | <img src="http://pngimg.com/uploads/instagram/instagram_PNG10.png" width="20">| [com.burbn.instagram](https://github.com/culturally/Instagram-iOS-SSL-pinning-bypass/releases/download/361.0/Instagram361.0.ipa) | 361.0.0 | IPA | [Click here](https://github.com/culturally/Instagram-iOS-SSL-pinning-bypass/releases/download/361.0/Instagram361.0.ipa) |
