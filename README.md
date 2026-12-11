@@ -49,7 +49,7 @@ It significantly raises the bar for on-path attackers performing interception, b
 
 **Bundle ID:** <code>com.burbn.instagram</code>
 
-| Version | Status | Tested | File Type | Download |
+| Version | Status | Tested Device | File Type | Download |
 | :-----: | :----- | :----- | :-------: | :------: |
 | **458.0** | 🆕 Latest | iOS 18 · iPhone  | IPA | [Download](https://github.com/culturally/Instagram-iOS-SSL-pinning-bypass/releases/download/458.0/Instagram458.ipa) |
 | 390.0.0 | ✅ Stable | iOS 18 · iPhone  | IPA | [Download](https://github.com/culturally/Instagram-iOS-SSL-pinning-bypass/releases/download/390.0/Instagram390.ipa) |
